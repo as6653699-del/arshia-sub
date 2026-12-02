@@ -1,9 +1,21 @@
-vless://ae63fc82-33cf-4e57-abf1-431067ee54ff@179.254.166.8:443?security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=%2Fgrpc.reflection.v1alpha.ServerReflection%2FServerReflectionInfo%2F&allowInsecure=0&sni=rankbackoff.cleanfoodshop.org#arshiashahipoor
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@13.40.131.107:443#arshiashahipoor
 
-vless://bc674dd1-a012-4e15-b0aa-08dc09999837@77.90.25.145:8450?security=tls&encryption=none&insecure=0&fp=edge&type=grpc&serviceName=Arma2ra&allowInsecure=0&sni=arma2ra.ru#arshiashahipoor
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpoVVhwT3ZON0h5RmRnNElqQW9XSkJEQTdlWlF0WHVUU2dCRE5DQ2ZrUDFzPQ@n1.cover20.ir:38760#arshiashahipoor
 
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@3.9.179.72:443#arshiashahipoor
+vless://a3b2f5a8-f02a-4adc-aeb3-8b1a8c99df65@tr.storevpn.shop:32453?security=reality&encryption=none&pbk=EAbHDypncOIm7SY3o9c36dL9FOdldcJIm8CSlFQSsgU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=871c79e64aacf132#arshiashahipoor
 
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@18.196.63.49:443#arshiashahipoor
+vless://f9ac2d70-8666-4060-b71e-79314c1b5751@god.parsamh.me:443?mode=auto&path=%2F&security=reality&encryption=mlkem768x25519plus.native.0rtt.9jYkJe_WW9hJccEzCAUT86lbU_3o8FbB7ptdH3IyQ0g&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=T7apE7hNXwkXK5Nm7bnLAimcuO8QmyS3K_NoLHlxH20&host=google.com&fp=chrome&spx=%2F09d0d5711a5f1c5&type=xhttp&sni=www.goo.gl&sid=949204659454df#arshiashahipoor
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBNjAzNEM0MTA2QzE0QTU0RUJCNzlBM0Y5Qjg0MzI5Nw@198.46.171.187:23331#arshiashahipoor
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Q2cyRHc0T2hkQlpocWJlTzlaVEEzZy9Hay9BdnNyWVpHaEFKZUduUUl4ND0@18.130.3.73:443#arshiashahipoor
+
+vless://f02406d4-d795-4366-9799-c8186d6c026e@kz1.stich.my:443?security=reality&encryption=none&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=kz1.stich.my&sid=305321c34191f1f3#arshiashahipoor
+
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206MExYRHBUaXVXbWRucCsrYWN4U0NMTkR0QW1qMEd1S3BvcEFLR1NZMTl2Yz06L0FJMi81UUhPZzdaUDVSRGsra044YnJoOGZOSHYraktBUUNxRFArWUpvaz0@u1.melodifypath.info:20053#arshiashahipoor
+
+vless://ea57e8cd-6a5c-4cf5-a069-6e9346322c59@153.52.143.252:443?security=reality&encryption=none&pbk=zRVSRinqebogFvlL5GWcaYfLlKGueXknigEI-f-tKAI&host=%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=express.mult-fandom.ru&sid=d82c4b67f9a13e5c#arshiashahipoor
+
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpqVURLLWRua0xlNWlud2xjWktrVWE4eGN6LUpydHNUVg@185.20.136.240:1080#arshiashahipoor
+
+vless://6702b0a2-801f-000c-a5b1-024c87e151d1@192.144.14.217:443?security=reality&encryption=none&pbk=H9fcn9PYzwPVE1egy37sbK04CCXE0dn4goOfiFFsIEs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=rf.stich.my&sid=acc22b7b5ba9dbf2#arshiashahipoor
+
+vless://3047868f-87ec-4b25-9ad9-e4f1ea103033@panel.hoseinaz.ir:443?mode=packet-up&path=%2Fshop&security=reality&encryption=none&extra=%7B%22mode%22%3A%22packet-up%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=8C9qXUL6bvK3i-MiPo9FnmP0YO6TYhjfSRfU808g9HE&host=panel.hoseinaz.ir&fp=chrome&spx=%2F9fb98a583b5434a&type=xhttp&sni=staticview.microsoft.com&sid=6d#arshiashahipoor
