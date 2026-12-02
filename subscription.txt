@@ -7,3 +7,4 @@ vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8565?security=reality
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpqVURLLWRua0xlNWlud2xjWktrVWE4eGN6LUpydHNUVg@185.20.136.240:1080#arshiashahipoor
 
 vless://b79e69f9-fa1b-4016-a5b2-9cc9bb9e9b72@premiumspeed.sahanwickramasinghe.com:443?security=tls&encryption=none&insecure=1&headerType=none&fp=chrome&type=tcp&allowInsecure=1&sni=www.googleapis.cn#arshiashahipoor
+vless://3353dd68-095d-4038-b2bc-1bd1db93596e@angel.wowwow851.ir:20873?security=&encryption=none&headerType=&type=tcp#arshiashahipoor
