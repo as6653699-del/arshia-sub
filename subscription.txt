@@ -1,15 +1,15 @@
-vless://996371a4-91a9-475b-9638-b4491285c526@angel.wowwow851.ir:20873?security=&encryption=none&headerType=&type=tcp#arshiashahipoor
+vless://a6890bb5-7821-4687-96e2-6041ce2d239b@angel.wowwow851.ir:20873?security=&encryption=none&headerType=&type=tcp#arshiashahipoor
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToydXh3OGV5ZWtsbVNqQXFnR09kZzR6@5.45.69.160:41212#arshiashahipoor
+vless://d6517c1d-f348-4435-a82d-a8c0f6ceef5a@31.76.59.83:2053?mode=multi&security=reality&encryption=none&pbk=rhjILTaSHn11YKKpCjIA5lfPiCMxUWszEGBPMcH8tGU&fp=chrome&type=grpc&serviceName=grpc-service&sni=www.lufthansa.com&sid=98facc870c7c47eb#arshiashahipoor
 
 vless://9412d680-6db4-436c-ba67-13eae8fb609b@87.58.203.36:8443?security=reality&encryption=none&pbk=FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=nl8.zelviroi.org&sid=7da3ba09a037e956#arshiashahipoor
 
 vless://012c68c0-8f80-4f42-a6c3-1c30b775c2c1@vpn-4b16.al1.wcloud.pw:443?security=reality&encryption=none&pbk=OFBslJZsRDzVsaHWZm2GiT6HcLaP8rMfaHIjWUXQ1x0&headerType=none&fp=chrome&spx=%2F&type=tcp&sni=vpn-4b16.al1.wcloud.pw&sid=dcbb245cace3e01e#arshiashahipoor
 
-vless://9346a2f7-193d-4a9f-a64a-2386f530068e@192.255.149.219:443?security=reality&encryption=none&pbk=18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=96c3071ad2ae0e73#arshiashahipoor
-
 vless://d6517c1d-f348-4435-a82d-a8c0f6ceef5a@82.22.134.13:25001?security=reality&encryption=none&pbk=OJLt2sJ2yh3cjr4W-smWQyjguhhtBmHY4OD9XsQoVVY&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cdn.amplitude.com&sid=8fdcde3347a98cd6#arshiashahipoor
 
-vless://ca416814-a49f-4994-8558-b0475df6b217@94.103.2.48:443?security=reality&encryption=none&pbk=WScRDlKWcs7NSnn1ljMxB-eN4fcMhpc_Zgb_J3XmzDU&fp=firefox&type=grpc&serviceName=grpc&sni=www.nespresso.com&sid=8f6b499e#arshiashahipoor
+vless://9346a2f7-193d-4a9f-a64a-2386f530068e@192.255.149.219:443?security=reality&encryption=none&pbk=18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=96c3071ad2ae0e73#arshiashahipoor
+
+vless://8f63bf44-86b1-4591-88fb-e31baffb7d79@109.73.196.159:443?security=reality&encryption=none&pbk=6X3vcZB_OFywuzUwEZSldU5wN__KQ-4V-smg2wtZpTI&headerType=&fp=edge&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=ashikaga.edgepool.net&sid=c782bda8e94bbebc#arshiashahipoor
 
 trojan://ne1ozlAH6MjcB177@tahrim.haiocloud.com:443?security=tls&insecure=1&headerType=none&type=tcp&allowInsecure=1&sni=tahrim.haiocloud.com#arshiyashahipoor%20%D9%85%D8%AE%D8%B5%D9%88%D8%B5%20%D8%AC%D9%85%D9%86%D8%A7%DB%8C
