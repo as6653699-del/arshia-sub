@@ -72,3 +72,10 @@ ss://YWVzLTI1Ni1nY206cXBvd2lfdmlwX3R1bm5lbF8yMDI2X3NlY3VyZQ@211.233.33.228:8388#
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyYzBPWGdvdDhOM1h4NkV6aFNjdXcxWEtzS1Q3ZFNqcg@157.180.117.29:51011#%F0%9F%87%AB%F0%9F%87%AE%20Helsinki%2C%2018%2C%20Finland
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.62:8080#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpmdWNrZnVja3hqcGdmdw@ipv4.ap-northeast-1.aws.proxy.moslb.com:8087#%F0%9F%87%AF%F0%9F%87%B5%20Tokyo%2C%2013%2C%20Japan
+
+vless://e249a4d4-4264-4298-9a96-12a7a501db6a@85.192.30.250:8443?security=reality&encryption=none&pbk=uES_htUBRFzSSCbHU2Bxk5D3mtQmKfSKhD8pmzZmRxc&headerType=none&fp=qq&type=tcp&sni=max.ru#arshiashahipoor
+vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.244:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=edge&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#arshiashahipoor
+vless://e8bc7c8c-835c-485c-844d-d6cec6d2d3b0@96.9.212.155:443?security=reality&encryption=none&pbk=2oBpjESCS0Np7XA3MbuPIsImBCZi-Cx3dO1zmuU-vkc&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=cf2d7ad45f0bca98#arshiashahipoor
+vless://f7b5d933-d966-46f2-bf16-7824eeb41dfc@193.233.127.196:8445?security=reality&encryption=none&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&host=%2F%3FTelegram---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=nl03.oasisv.su&sid=e632bdae512b4ccc#arshiashahipoor
+vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@fi-hel-1.opentun.net:8443?mode=gun&security=reality&encryption=none&authority=www.bing.com&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&fp=firefox&spx=%2F&type=grpc&serviceName=opentun-grpc&sni=www.bing.com&sid=be7988e8#arshiiyashahipoor
+trojan://ne1ozlAH6MjcB177@tahrim.haiocloud.com:443?security=tls&insecure=1&headerType=none&type=tcp&allowInsecure=1&sni=tahrim.haiocloud.com#arshiyashahipoor%20%D9%85%D8%AE%D8%B5%D9%88%D8%B5%20%D8%AC%D9%85%D9%86%D8%A7%DB%8C
