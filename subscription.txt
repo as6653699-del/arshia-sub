@@ -1,3 +1,5 @@
+vless://a87fc692-0d20-441a-c640-9eccf448bf42@s4.zynetraq.ir:2087?pcs=fe38fcfdbd42b851d5254d340b33db54788251bf604ee6fa2baa78d86c52983e&alpn=h2%2Chttp%2F1.1%2Ch3&fp=chrome&type=xhttp&sni=s4.zynetraq.ir&mode=auto&path=%2FBetForward&security=tls&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&insecure=0&host=s4.zynetraq.ir&allowInsecure=0#arshiyashahipoor%20%20%D9%85%D8%AE%D8%B5%D9%88%D8%B5%20%D8%A7%DB%8C%D9%86%D8%B3%D8%AA%D8%A7%DA%AF%D8%B1%D8%A7%D9%85%0A
+
 vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@194.122.84.166:2443?path=%2Falfa-ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=frnode82137.pirs.dev#arshiashahipoor
 
 vless://1b62ebfb-0329-42c5-b26c-358c9efa8a14@2.27.12.161:443?security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=be7988e8#arshiashahipoor
